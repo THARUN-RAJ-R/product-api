@@ -1,0 +1,27 @@
+[package]
+name = "product-api"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = "0.7"
+tokio = { version = "1", features = ["full"] }
+sqlx = { version = "0.8", features = ["runtime-tokio-rustls", "postgres", "chrono", "uuid", "bigdecimal", "rust_decimal"] }
+redis = { version = "0.25", features = ["tokio-comp", "connection-manager"] }  # Latest v1 has API changes; v0.25 stable
+tower = "0.4"
+tower-http = { version = "0.5", features = ["cors", "trace"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1.6", features = ["v4", "serde"] }
+rust_decimal = { version = "1.34", features = ["serde"] }
+jsonwebtoken = "9"
+bcrypt = "0.15"
+dotenv = "0.15"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+validator = { version = "0.18", features = ["derive"] }
+thiserror = "1.0"
+anyhow = "1.0"
+reqwest = { version = "0.12", features = ["json", "rustls-tls"] }
+utoipa = { version = "5.4", features = ["axum_extras", "chrono", "uuid", "decimal"] }

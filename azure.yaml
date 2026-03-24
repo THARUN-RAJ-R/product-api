@@ -1,0 +1,10 @@
+name: product-api
+metadata:
+  template: product-api-rust-axum@0.1.0
+services:
+  api:
+    project: .
+    host: containerapp
+    language: docker
+    docker:
+      path: ./Dockerfile
